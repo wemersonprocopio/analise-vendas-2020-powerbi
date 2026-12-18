@@ -11,3 +11,7 @@ linkedin_projeto.txt
 
 # Arquivos temporários do Office
 ~$*
+
+
+# Arquivo .pbix (contém os dados da planilha, não redistribuída)
+*.pbix

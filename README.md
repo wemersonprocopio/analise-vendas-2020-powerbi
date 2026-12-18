@@ -64,7 +64,7 @@ sales_performance.SemanticModel/    tabelas, medidas e Power Query (TMDL)
 relatorio.png / analise2.png        planos de fundo da capa e da análise
 background.pptx                     arquivo de criação dos planos de fundo
 Documentacao_Relatorio_Vendas_2020.pdf
-Documento_Vendas_3_medidas_uso.docx documentação editável
+Documento_3_medidas_uso.docx documentação editável
 ```
 
 ## Como abrir
