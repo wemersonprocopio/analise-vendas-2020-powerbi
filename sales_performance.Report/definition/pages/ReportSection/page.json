@@ -14,7 +14,7 @@
               "name": {
                 "expr": {
                   "Literal": {
-                    "Value": "'analise2.png'"
+                    "Value": "'fundo_analise.png'"
                   }
                 }
               },
@@ -23,7 +23,7 @@
                   "ResourcePackageItem": {
                     "PackageName": "RegisteredResources",
                     "PackageType": 1,
-                    "ItemName": "analise28316424076610223.png"
+                    "ItemName": "fundo_analise3163182222389129.png"
                   }
                 }
               },
